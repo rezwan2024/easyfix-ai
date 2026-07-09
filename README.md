@@ -51,4 +51,4 @@ This repository's `ship` branch contains the built extension, ready to load dire
 
 ## Source code
 
-The full development source (React + TypeScript, built with [WXT](https://wxt.dev)) lives on the [`main` branch](https://github.com/rezwan2024/easyfix-ai/tree/main) of this repository.
+The full development source (React + TypeScript, built with [WXT](https://wxt.dev)) lives on the [dev branch](https://github.com/rezwan2024/easyfix-ai/tree/dev) of this repository.
