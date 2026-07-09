@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>EasyFix Phase 5 Test</title>
+  <style>
+    body { font-family: sans-serif; padding: 80px 50px; }
+    .field { margin: 16px 0; }
+    textarea, [contenteditable], input { display: block; width: 320px; }
+    textarea { height: 90px; }
+    [contenteditable] { border: 1px solid #ccc; padding: 8px; min-height: 40px; }
+    #outside { margin-top: 60px; padding: 20px; background: #f0f0f0; }
+  </style>
+</head>
+<body>
+  <!-- Normal fields: should show Fix button -->
+  <div class="field">
+    <label>Textarea:</label>
+    <textarea id="ta">Hello this is textarea text to select for testing.</textarea>
+  </div>
+  <div class="field">
+    <label>Contenteditable:</label>
+    <div id="ce" contenteditable="true">Hello this is editable content to select for testing.</div>
+  </div>
+
+  <!-- Input: should NOT show Fix button -->
+  <div class="field">
+    <label>Input (no Fix button):</label>
+    <input id="inp" type="text" value="No button should appear for inputs.">
+  </div>
+
+  <!-- A textarea positioned near the top of the viewport for flip-below test -->
+  <textarea id="top-ta" style="position:fixed;top:4px;left:10px;width:220px;height:36px;z-index:1;">Near top — button should flip below</textarea>
+
+  <!-- Non-editable area for outside-click test -->
+  <div id="outside">Click here to test outside-click hiding</div>
+
+  <!-- Spacer: makes page taller than viewport so scroll events actually fire -->
+  <div style="height:2000px;"></div>
+</body>
+</html>
